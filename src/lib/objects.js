@@ -81,6 +81,10 @@ export const OBJECTS = [
     cardCover: "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/db2d4fc9a_.jpg",
     gallery: [
       "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/db2d4fc9a_.jpg",
+      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/334955353e351a4365e267173f847c94_798eca66c6a05d2a3344f31ccf4c0661_15.jpg",
+      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/ab67912c8012a1269c32a706bf62a25a_cb9f921061d4ed1a438da7fe091a12d0_18.jpg",
+      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/c30112699d63fbe88d9e20b8c4fd7bb6_58c891ec83fa91249f56a06dd6f521f4_17.jpg",
+      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/0c866ec51e03d989350f8af5a0936389_8aba4f8d5d8a6a49ef08e3e702bca1cc_16.jpg",
       "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/9b79bd72f_1.jpg",
       "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/4e5d0e98b_2.jpg",
       "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/65be93c5c_3.jpg",
