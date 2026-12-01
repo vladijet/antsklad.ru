@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { setPageSeo, HOME_SEO } from "@/lib/seo";
 import { useParams, Link } from "react-router-dom";
-import { Phone, MapPin, ArrowLeft } from "lucide-react";
+import { Phone, MapPin, ArrowLeft, ExternalLink } from "lucide-react";
 import Header from "@/components/site/Header";
 import Benefits from "@/components/site/Benefits";
 import ContactBlock from "@/components/site/ContactBlock";
@@ -81,10 +81,13 @@ export default function ObjectPage() {
               <div className="mt-6 space-y-4 text-[#C9D1DC] leading-relaxed">{o.about.map((p) => <p key={p}>{p}</p>)}<p>Копии всех документов предоставляем по запросу.</p></div>
             </section>
 
-            {o.map && <section>
+            {o.coords && <section>
               <h2 className="text-2xl font-black uppercase">Расположение</h2>
               <ul className="mt-4 font-mono text-sm text-[#D1D5DB] space-y-1">{o.metro.map((m) => <li key={m}>● м. {m}</li>)}</ul>
-              <iframe title="map" loading="eager" className="mt-6 w-full h-[416px] rounded-3xl border border-white/10" src={o.map} />
+              <iframe title="map" loading="eager" className="mt-6 w-full h-[416px] rounded-3xl border border-white/10" src={`https://yandex.ru/map-widget/v1/?ll=${o.coords.join(",")}&pt=${o.coords.join(",")},pm2ywl&z=16`} />
+              <a href={`https://yandex.ru/maps/?pt=${o.coords.join(",")}&z=17&l=map`} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 font-mono text-sm text-[#E9F056] transition-transform hover:translate-x-1">
+                <MapPin className="w-4 h-4" /> Открыть в Яндекс Картах <ExternalLink className="w-3.5 h-3.5" />
+              </a>
             </section>}
 
             {o.slug === "pilotnaya-11" && <UseCases />}
