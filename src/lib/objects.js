@@ -1,7 +1,7 @@
-const CARD = "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/01dd1606e_.png";
-const HERO = "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/a2b88b238_2.png";
+const CARD = "/images/01dd1606e_.jpg";
+const HERO = "/images/a2b88b238_2.jpg";
 
-const TOLEDOVA = "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/3f020b5c2_.jpg";
+const TOLEDOVA = "/images/3f020b5c2_.webp";
 
 export const PHONE = "+7 (922) 024-44-35";
 export const PHONE_HREF = "tel:+79220244435";
@@ -23,17 +23,17 @@ export const OBJECTS = [
     cardCover: CARD,
     gallery: [
       CARD,
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/cfb31bd34_10.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/fe8a73de6_9.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/4a6534a98_8.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/451812c8e_3.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/4a81dcba5_7.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/281f2c6b1_6.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/32cad6f8f_5.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/e2cf29dbe_.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/90ae6a155_.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/0536acdd1_2.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/b92a525b1_11.jpg",
+      "/images/cfb31bd34_10.webp",
+      "/images/fe8a73de6_9.webp",
+      "/images/4a6534a98_8.webp",
+      "/images/451812c8e_3.webp",
+      "/images/4a81dcba5_7.webp",
+      "/images/281f2c6b1_6.webp",
+      "/images/32cad6f8f_5.webp",
+      "/images/e2cf29dbe_.webp",
+      "/images/90ae6a155_.webp",
+      "/images/0536acdd1_2.webp",
+      "/images/b92a525b1_11.webp",
     ],
     specs: [
       ["Общая площадь", "806 м²"],
@@ -77,26 +77,26 @@ export const OBJECTS = [
     area: "509 м²",
     land: "14 соток",
     power: "145 кВт",
-    cover: "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/db2d4fc9a_.jpg",
-    cardCover: "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/db2d4fc9a_.jpg",
+    cover: "/images/db2d4fc9a_.webp",
+    cardCover: "/images/db2d4fc9a_.webp",
     gallery: [
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/db2d4fc9a_.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/334955353e351a4365e267173f847c94_798eca66c6a05d2a3344f31ccf4c0661_15.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/ab67912c8012a1269c32a706bf62a25a_cb9f921061d4ed1a438da7fe091a12d0_18.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/c30112699d63fbe88d9e20b8c4fd7bb6_58c891ec83fa91249f56a06dd6f521f4_17.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/0c866ec51e03d989350f8af5a0936389_8aba4f8d5d8a6a49ef08e3e702bca1cc_16.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/9b79bd72f_1.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/4e5d0e98b_2.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/65be93c5c_3.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/53231ff0b_4.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/e9df80825_6.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/096becacc_7.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/e461f7a33_8.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/f046a5432_10.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/6493fae8b_11.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/539d1ddee_12.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/35ada38e7_13.jpg",
-      "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/c74c88449_14.jpg",
+      "/images/db2d4fc9a_.webp",
+      "/images/334955353e351a4365e267173f847c94_798eca66c6a05d2a3344f31ccf4c0661_15.webp",
+      "/images/ab67912c8012a1269c32a706bf62a25a_cb9f921061d4ed1a438da7fe091a12d0_18.webp",
+      "/images/c30112699d63fbe88d9e20b8c4fd7bb6_58c891ec83fa91249f56a06dd6f521f4_17.webp",
+      "/images/0c866ec51e03d989350f8af5a0936389_8aba4f8d5d8a6a49ef08e3e702bca1cc_16.webp",
+      "/images/9b79bd72f_1.webp",
+      "/images/4e5d0e98b_2.webp",
+      "/images/65be93c5c_3.webp",
+      "/images/53231ff0b_4.webp",
+      "/images/e9df80825_6.webp",
+      "/images/096becacc_7.webp",
+      "/images/e461f7a33_8.webp",
+      "/images/f046a5432_10.webp",
+      "/images/6493fae8b_11.webp",
+      "/images/539d1ddee_12.webp",
+      "/images/35ada38e7_13.webp",
+      "/images/c74c88449_14.webp",
     ],
     specs: [
       ["Общая площадь", "509 м²"],

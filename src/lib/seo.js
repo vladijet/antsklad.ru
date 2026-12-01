@@ -4,7 +4,7 @@ export const HOME_SEO = {
   title: "AntSklad — готовые склады и коммерческие здания в Екатеринбурге от собственника",
   description: "В хороших локациях, с адаптацией под любой бизнес",
   path: "/",
-  image: "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/5ede929c7_home.png",
+  image: "/images/og-home.jpg",
 };
 
 function setMeta(attr, key, content) {
@@ -19,6 +19,7 @@ function setMeta(attr, key, content) {
 
 export function setPageSeo({ title, description, path, image, jsonLd }) {
   const url = SITE + path;
+  if (image?.startsWith("/")) image = SITE + image;
   document.title = title;
   setMeta("name", "description", description);
   setMeta("property", "og:title", title);

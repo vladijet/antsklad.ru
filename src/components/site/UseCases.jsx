@@ -1,10 +1,9 @@
 import { Image } from "@/components/ui/image";
 
-const BASE = "https://media.base44.com/images/public/6adc6b588f36fadc6ae176ca/";
 const ITEMS = [
-  ["Автосервиса", BASE + "3aedcaa9d_.jpg"],
-  ["Даркстора", BASE + "d9e400a79_.jpg"],
-  ["Мебельного производства", BASE + "4f8b42a46_.jpg"],
+  ["Автосервиса", "/images/3aedcaa9d_.webp"],
+  ["Даркстора", "/images/d9e400a79_.webp"],
+  ["Мебельного производства", "/images/4f8b42a46_.webp"],
 ];
 
 export default function UseCases() {

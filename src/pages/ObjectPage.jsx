@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import { setPageSeo, HOME_SEO } from "@/lib/seo";
-import { Image } from "@/components/ui/image";
 import { useParams, Link } from "react-router-dom";
 import { Phone, MapPin, ArrowLeft } from "lucide-react";
 import Header from "@/components/site/Header";
@@ -26,7 +25,7 @@ export default function ObjectPage() {
         "@type": "Product",
         name: o.title,
         description,
-        image: o.cardCover || o.cover,
+        image: `https://antsklad1.base44.app${o.cardCover || o.cover}`,
         offers: { "@type": "Offer", price: o.price.replace(/\D/g, ""), priceCurrency: "RUB", url: `https://antsklad1.base44.app/objects/${o.slug}` },
       },
     });
@@ -48,12 +47,12 @@ export default function ObjectPage() {
           <div className="lg:col-span-12 space-y-12 min-w-0">
             <div>
               <div className="aspect-[16/10] rounded-3xl border border-white/10 overflow-hidden">
-                <Image src={o.gallery[img]} alt={o.title} loading="eager" fetchPriority="high" quality={65} className="w-full h-full object-cover" />
+                <img src={o.gallery[img]} alt={o.title} loading="eager" fetchPriority="high" decoding="async" className="w-full h-full object-cover" />
               </div>
               <div className={`mt-1 flex gap-3 overflow-x-auto pt-2 pb-2 px-1 ${o.gallery.length < 2 ? "hidden" : ""}`}>
                 {o.gallery.map((g, i) => (
                   <button key={g} onClick={() => setImg(i)} className={`shrink-0 w-28 aspect-[16/10] rounded-xl overflow-hidden border-2 transition-transform hover:scale-105 ${i === img ? "border-[#E9F056]" : "border-transparent opacity-60"}`}>
-                    <Image src={g} alt="" loading="lazy" quality={55} className="w-full h-full object-cover" />
+                    <img src={g} alt="" loading="lazy" decoding="async" className="w-full h-full object-cover" />
                   </button>
                 ))}
               </div>
